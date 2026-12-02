@@ -36,7 +36,7 @@
 <li class="nav-item"><a class="nav-link" href="../experience/">experience</a></li>
 <li class="nav-item active"><a class="nav-link" href="../projects/">projects <span class="sr-only">(current)</span></a></li>
 <li class="nav-item"><a class="nav-link" href="../news/">announcements</a></li>
-<li class="nav-item"><a class="nav-link" href="../cv.pdf">cv</a></li>
+<li class="nav-item"><a class="nav-link" href="../cv.pdf" target="_blank" rel="noopener">cv</a></li>
 <li class="nav-item"><button id="search-toggle" class="nav-link search-hint" type="button" title="Search (ctrl k)" aria-label="Open search">ctrl k<i class="fa-solid fa-magnifying-glass"></i></button></li>
 <li class="nav-item"><button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"><i class="fa-solid fa-circle-half-stroke" id="light-toggle-system"></i><i class="fa-solid fa-moon" id="light-toggle-dark"></i><i class="fa-solid fa-sun" id="light-toggle-light"></i></button></li>
 </ul>
@@ -48,12 +48,21 @@
 <div class="post">
 <header class="post-header">
 <h1 class="post-title">projects</h1>
-<p class="post-description">Research projects with code. Each card links to its repository.</p>
+<p class="post-description">Research projects. Each card links to its repository or paper.</p>
 </header>
 <article>
 <div class="projects">
 <a id="research" href="#research"><h2 class="category">research</h2></a>
 <div class="card-grid cols-3">
+<a href="https://arxiv.org/abs/2607.19712" rel="external nofollow noopener" target="_blank">
+<div class="card">
+<div class="card-body">
+<h2 class="card-title">Reward Model Inference</h2>
+<p class="card-text">A native C++ reward-model engine on ONNX Runtime benchmarked against PyTorch eager, torch.compile, and FastAPI for RLHF scoring: latency, throughput, and batching on CPU and GPU.</p>
+<p class="card-meta"><i class="ai ai-arxiv"></i>arXiv:2607.19712</p>
+</div>
+</div>
+</a>
 <a href="https://github.com/NLPlabMSU/babylm-translation-scripts" rel="external nofollow noopener" target="_blank">
 <div class="card">
 <div class="card-body">
@@ -99,7 +108,7 @@
 </div>
 </main>
 <footer class="fixed-bottom">
-<div class="container">&copy; Copyright 2026 Vishnu Pulipaka. Design adapted from the <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Last updated: November 1, 2026.</div>
+<div class="container">&copy; Copyright 2026 Vishnu Pulipaka. Design adapted from the <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Last updated: December 1, 2026.</div>
 </footer>
 <button id="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
 <script src="../assets/js/site.js"></script>

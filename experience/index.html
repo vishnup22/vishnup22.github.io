@@ -36,7 +36,7 @@
 <li class="nav-item active"><a class="nav-link" href="../experience/">experience <span class="sr-only">(current)</span></a></li>
 <li class="nav-item"><a class="nav-link" href="../projects/">projects</a></li>
 <li class="nav-item"><a class="nav-link" href="../news/">announcements</a></li>
-<li class="nav-item"><a class="nav-link" href="../cv.pdf">cv</a></li>
+<li class="nav-item"><a class="nav-link" href="../cv.pdf" target="_blank" rel="noopener">cv</a></li>
 <li class="nav-item"><button id="search-toggle" class="nav-link search-hint" type="button" title="Search (ctrl k)" aria-label="Open search">ctrl k<i class="fa-solid fa-magnifying-glass"></i></button></li>
 <li class="nav-item"><button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"><i class="fa-solid fa-circle-half-stroke" id="light-toggle-system"></i><i class="fa-solid fa-moon" id="light-toggle-dark"></i><i class="fa-solid fa-sun" id="light-toggle-light"></i></button></li>
 </ul>
@@ -48,7 +48,7 @@
 <div class="post">
 <header class="post-header">
 <h1 class="post-title">experience</h1>
-<p class="post-description">Research and industry experience and education. See also my <a href="../cv.pdf">CV</a>.</p>
+<p class="post-description">Research and industry experience and education. See also my <a href="../cv.pdf" target="_blank" rel="noopener">CV</a>.</p>
 </header>
 <article>
 <h2 id="education">Education</h2>
@@ -57,15 +57,26 @@
 <div class="cv-row top"><div><b>B.Tech. in Electronics and Communication Engineering</b>, Sreenidhi Institute of Science and Technology</div><div>2020 – 2024</div></div>
 
 <h2 id="research-experience">Research Experience</h2>
+<div class="cv-row"><div><i>Reward Model Inference Runtimes for RLHF</i>, independent research (with Anish Katta and Deva Rohit Reddy Peddireddy)</div><div>2026</div></div>
+<ul class="tight">
+<li>Built a native C++ reward-model inference engine on ONNX Runtime, verified it against the PyTorch reference, and benchmarked it against PyTorch eager mode, torch.compile, and FastAPI on CPU and GPU over repeated independent runs.</li>
+<li>The engine was fastest on CPU; on GPU, torch.compile came out ahead. Batching strategy affected throughput more than the choice of language or runtime. Preprint on arXiv.</li>
+</ul>
 <div class="cv-row"><div><i>Translated Training Data for Hindi and Telugu</i>, Montclair State University (with Prof. Libby Barak)</div><div>2026</div></div>
 <ul class="tight">
 <li>Translated the English BabyLM corpus into Hindi and Telugu with IndicTrans2 and trained GPT-BERT and GPT-Wee models (about 98M parameters) on 4× A100 GPUs with Hugging Face Accelerate.</li>
-<li>Published in the Proceedings of the Second BabyLM Workshop (ACL, 2026); corpora released on Hugging Face.</li>
+<li>Published in the Proceedings of the Second BabyLM Workshop (EMNLP 2026); corpora released on Hugging Face.</li>
 </ul>
-<div class="cv-row"><div><i>Monolingual and Multilingual Causal Models for Dravidian Languages</i>, independent research</div><div>2026</div></div>
+<div class="cv-row"><div><i>Monolingual or Multilingual? Tokenization and Causal Language Modeling for Dravidian Languages</i>, independent research</div><div>2026</div></div>
 <ul class="tight">
 <li>Trained five GPT-2 models from scratch: four monolingual models with 32K tokenizers and one joint model with a shared 64K tokenizer, on cleaned CC-100, Wikipedia, and Samanantar data.</li>
 <li>Monolingual models outperformed mGPT on sentiment classification and NER, and their tokenizers were more efficient in all four languages.</li>
+<li>Accepted at ICON 2026 (poster with short oral).</li>
+</ul>
+<div class="cv-row"><div><i>Script and Morphology Effects on Telugu and Hindi Tokenization</i>, independent research</div><div>2026</div></div>
+<ul class="tight">
+<li>Compared eight tokenizers on formal, informal, native-script, and romanized Hindi and Telugu text, with an exploratory analysis of 144 morphological forms.</li>
+<li>Accepted at ICON 2026 (poster with short oral).</li>
 </ul>
 <div class="cv-row"><div><i>Fairness Regression Testing for LLM Updates</i>, independent research</div><div>2026</div></div>
 <ul class="tight">
@@ -77,8 +88,8 @@
 </ul>
 
 <h2 id="professional-experience">Professional Experience</h2>
-<div class="cv-row"><div><b>Technical Intern I</b>, WorldLink US</div><div>Sep 2026 – present</div></div>
-<ul class="tight"><li>LLM systems for network intelligence: anomaly analysis, agentic AI, and MCP.</li></ul>
+<div class="cv-row"><div><b>AI Engineer (Technical Intern I)</b>, WorldLink US</div><div>Sep 2026 – present</div></div>
+<ul class="tight"><li>Multi-agent AI platform for network health assessment and incident investigation: multi-stage agent workflows with MCP tool use, guarded tool execution, graph-grounded retrieval, and agent trajectory tracing.</li></ul>
 <div class="cv-row"><div><b>AI/ML Intern</b>, VTS360</div><div>Aug – Sep 2026</div></div>
 <ul class="tight"><li>RAG pipelines, LLM applications, and ML infrastructure on Azure.</li></ul>
 <div class="cv-row"><div><b>Data Engineer (Volunteer)</b>, Saayam For All</div><div>Mar – Aug 2026</div></div>
@@ -89,7 +100,7 @@
 </div>
 </main>
 <footer class="fixed-bottom">
-<div class="container">&copy; Copyright 2026 Vishnu Pulipaka. Design adapted from the <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Last updated: November 1, 2026.</div>
+<div class="container">&copy; Copyright 2026 Vishnu Pulipaka. Design adapted from the <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Last updated: December 1, 2026.</div>
 </footer>
 <button id="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
 <script src="../assets/js/site.js"></script>
